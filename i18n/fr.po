@@ -1,0 +1,195 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* usb_protocole
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 00:00+0000\n"
+"PO-Revision-Date: 2026-12-02 00:00+0000\n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: usb_protocole
+#: code:/usb_protocole/models/pos_printer.py:10
+#: model:ir.model.fields.selection,name:usb_protocole.selection__pos_printer__printer_type__usb
+msgid "USB"
+msgstr "USB"
+
+#. module: usb_protocole
+#: code:/usb_protocole/models/pos_printer.py:13
+#: model:ir.model.fields,field_description:usb_protocole.field_pos_printer__usb_vendor_id
+msgid "USB Vendor ID"
+msgstr "ID Fabricant USB"
+
+#. module: usb_protocole
+#: code:/usb_protocole/models/pos_printer.py:19
+#: model:ir.model.fields,field_description:usb_protocole.field_pos_printer__usb_product_id
+msgid "USB Product ID"
+msgstr "ID Produit USB"
+
+#. module: usb_protocole
+#: code:/usb_protocole/models/pos_printer.py:25
+#: model:ir.model.fields,field_description:usb_protocole.field_pos_printer__usb_serial
+msgid "USB Serial Number"
+msgstr "N° Série USB"
+
+#. module: usb_protocole
+#: code:/usb_protocole/models/pos_printer.py:31
+#: model:ir.model.fields,field_description:usb_protocole.field_pos_printer__usb_product_name
+msgid "USB Product Name"
+msgstr "Nom du Produit USB"
+
+#. module: usb_protocole
+#: model:ir.model.fields,help:usb_protocole.field_pos_printer__usb_vendor_id
+#: model:ir.model.fields,help:usb_protocole.field_pos_printer__usb_product_id
+#: model:ir.model.fields,help:usb_protocole.field_pos_printer__usb_serial
+msgid "Identifiant matériel de l'imprimante appairée (Vendor/Product ID, numéro de série) — sert à retrouver automatiquement l'imprimante à l'ouverture de la caisse."
+msgstr "Identifiant matériel de l'imprimante appairée (Vendor/Product ID, numéro de série) — sert à retrouver automatiquement l'imprimante à l'ouverture de la caisse."
+
+#. module: usb_protocole
+#: model:ir.model.fields,help:usb_protocole.field_pos_printer__usb_product_name
+msgid "Nom du produit renvoyé par le device USB (affichage)."
+msgstr "Nom du produit renvoyé par le device USB (affichage)."
+
+#. module: usb_protocole
+#: code:/usb_protocole/models/pos_printer.py:40
+msgid "USB printers can only be used as Receipt printers."
+msgstr "Les imprimantes USB ne peuvent être utilisées que comme imprimantes de tickets."
+
+#. module: usb_protocole
+#: model_terms:ir.ui.view,arch_db:usb_protocole.usb_protocole_res_config_settings_form
+msgid "USB Printer"
+msgstr "Imprimante USB"
+
+#. module: usb_protocole
+#: model_terms:ir.ui.view,arch_db:usb_protocole.usb_protocole_res_config_settings_form
+msgid "Connect a USB receipt printer directly via the browser"
+msgstr "Connectez une imprimante de tickets USB directement via le navigateur"
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:33
+msgid "Connecting a USB printer directly requires you to access Odoo via HTTPS."
+msgstr "La connexion directe d'une imprimante USB nécessite un accès à Odoo via HTTPS."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:41
+msgid "Your browser does not support connecting a USB printer directly. Only Chrome-based desktop browsers are supported."
+msgstr "Votre navigateur ne prend pas en charge la connexion directe d'une imprimante USB. Seuls les navigateurs de bureau basés sur Chrome sont pris en charge."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:71
+msgid "Several identical USB printers are authorized. The last one was used."
+msgstr "Plusieurs imprimantes USB identiques sont autorisées. La dernière a été utilisée."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:79
+msgid "Test print sent."
+msgstr "Impression de test envoyée."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:81
+msgid "Printer not paired on this browser."
+msgstr "Imprimante non appairée sur ce navigateur."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:84
+msgid "The selected device is not compatible with Odoo."
+msgstr "Le périphérique sélectionné n'est pas compatible avec Odoo."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:88
+msgid "Failed to open the USB printer."
+msgstr "Échec de l'ouverture de l'imprimante USB."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:103
+msgid "USB printer saved."
+msgstr "Imprimante USB enregistrée."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:106
+msgid "USB printer saved. To link it to a Point of Sale, add it via Receipt Printers."
+msgstr "Imprimante USB enregistrée. Pour la lier à un point de vente, ajoutez-la via les Imprimantes de tickets."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:123
+msgid "No device was selected."
+msgstr "Aucun périphérique n'a été sélectionné."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.js:189
+msgid "Failed to save the USB printer."
+msgstr "Échec de l'enregistrement de l'imprimante USB."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer_form.js:22
+msgid "Choose your USB printer in the browser window. A test page will be printed on it."
+msgstr "Choisissez votre imprimante USB dans la fenêtre du navigateur. Une page de test y sera imprimée."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer_form.js:34
+msgid "USB printer paired."
+msgstr "Imprimante USB appairée."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer_form.js:36
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer_form.js:39
+msgid "USB printer not paired."
+msgstr "Imprimante USB non appairée."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/test_usb_printer/test_usb_printer.js:62
+msgid "Connexion OK — page de test imprimée."
+msgstr "Connexion OK — page de test imprimée."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/test_usb_printer/test_usb_printer.js:68
+msgid "Imprimante non appairée sur ce navigateur (connectez-la via le bouton USB Printer)."
+msgstr "Imprimante non appairée sur ce navigateur (connectez-la via le bouton USB Printer)."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/test_usb_printer/test_usb_printer.js:74
+msgid "Imprimante non compatible."
+msgstr "Imprimante non compatible."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/test_usb_printer/test_usb_printer.js:80
+msgid "Impossible d'ouvrir l'imprimante USB."
+msgstr "Impossible d'ouvrir l'imprimante USB."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer.xml:6
+msgid "Connect USB-printer"
+msgstr "Connecter imprimante USB"
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/backend/connect_usb_printer/connect_usb_printer_form.xml:6
+msgid "Re-connect USB-printer"
+msgstr "Re-connecter imprimante USB"
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/app/utils/usb_printer.js:265
+msgid "Échec de l'impression"
+msgstr "Échec de l'impression"
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/app/utils/usb_printer.js:250
+msgid "Imprimante non appairée sur ce navigateur. Connectez-la via le bouton USB Printer."
+msgstr "Imprimante non appairée sur ce navigateur. Connectez-la via le bouton USB Printer."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/app/utils/usb_printer.js:256
+msgid "Il semble que l'imprimante manque de papier."
+msgstr "Il semble que l'imprimante manque de papier."
+
+#. module: usb_protocole
+#: code:/usb_protocole/static/src/app/utils/usb_printer.js:258
+msgid "Une erreur inconnue s'est produite : %s"
+msgstr "Une erreur inconnue s'est produite : %s"

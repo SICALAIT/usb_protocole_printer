@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_pos_printer_usb_form" model="ir.ui.view">
+        <field name="name">pos.printer.view.form.inherit.usb_protocole</field>
+        <field name="model">pos.printer</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_printer_form"/>
+        <field name="arch" type="xml">
+            <field name="printer_type" position="attributes">
+                <attribute name="invisible">False</attribute>
+            </field>
+            <field name="printer_ip" position="attributes">
+                <attribute name="invisible">printer_type != 'epson_epos' or printer_type == 'usb'</attribute>
+            </field>
+            <field name="use_lna" position="attributes">
+                <attribute name="invisible">printer_type != 'epson_epos'</attribute>
+            </field>
+            <field name="is_split_per_product" position="after">
+                <field name="usb_vendor_id" invisible="printer_type != 'usb'" readonly="1" force_save="1"/>
+                <field name="usb_product_id" invisible="printer_type != 'usb'" readonly="1" force_save="1"/>
+                <field name="usb_serial" invisible="printer_type != 'usb'" readonly="1" force_save="1"/>
+                <field name="usb_product_name" invisible="printer_type != 'usb'" readonly="1" force_save="1"/>
+                <widget name="usb_protocole.connect_usb_printer_form" colspan="2" invisible="printer_type != 'usb'"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_pos_printer_usb_kanban" model="ir.ui.view">
+        <field name="name">pos.printer.view.kanban.inherit.usb_protocole</field>
+        <field name="model">pos.printer</field>
+        <field name="inherit_id" ref="point_of_sale.view_pos_printer_kanban"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('use_lna_label')]" position="attributes">
+                <attribute name="invisible">printer_type == 'usb'</attribute>
+            </xpath>
+            <xpath expr="//div[hasclass('use_lna')]" position="attributes">
+                <attribute name="invisible">printer_type == 'usb'</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="usb_protocole.ConnectUsbPrinterForm">
+        <button type="button" class="btn btn-secondary" t-att-disabled="this.loading()" t-on-click="this.onClick">
+            Re-connect USB-printer
+        </button>
+    </t>
+
+</templates>
